@@ -29,7 +29,7 @@ em { color: var(--blue); font-style: normal; }
 .skip-link:focus { transform: translateY(0); }
 .section-shell { width: min(calc(100% - 48px), var(--max-width)); margin-inline: auto; }
 
-.site-header { position: relative; z-index: 20; display: flex; align-items: center; justify-content: space-between; width: min(calc(100% - 48px), var(--max-width)); min-height: 82px; margin-inline: auto; border-bottom: 1px solid var(--line); }
+.site-header { position: relative; z-index: 20; display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 82px; padding-inline: max(24px, calc((100% - var(--max-width)) / 2)); border-bottom: 1px solid var(--line); background: var(--blue-pale); }
 .site-header-minimal { justify-content: flex-end; }
 .brand { display: inline-flex; align-items: center; gap: 12px; font-family: "Manrope", sans-serif; font-weight: 700; letter-spacing: -0.02em; }
 .brand-mark { display: grid; width: 36px; height: 36px; place-items: center; border-radius: var(--radius); background: var(--blue); color: var(--white); font-size: 0.7rem; letter-spacing: 0.04em; }
@@ -209,8 +209,8 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
 }
 
 @media (max-width: 640px) {
-  .section-shell, .site-header, .site-footer { width: min(calc(100% - 32px), var(--max-width)); }
-  .site-header { min-height: 78px; }
+  .section-shell, .site-footer { width: min(calc(100% - 32px), var(--max-width)); }
+  .site-header { min-height: 78px; padding-inline: 16px; }
   .hero { grid-template-columns: 1fr; gap: 34px; padding-block: 36px 48px; }
   .portrait-photo { width: min(100%, 360px); }
   .hero h1 { font-size: 2.25rem; }
