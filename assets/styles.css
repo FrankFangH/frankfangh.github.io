@@ -1,12 +1,12 @@
 :root {
   --ink: #111111;
   --ink-soft: #111111;
-  --blue: #1769e0;
-  --blue-dark: #0b3f91;
-  --blue-pale: #eaf3ff;
+  --blue: #555555;
+  --blue-dark: #222222;
+  --blue-pale: #f1f1f1;
   --white: #ffffff;
-  --paper: #f8fafc;
-  --line: #dce5ef;
+  --paper: #f6f6f6;
+  --line: #d8d8d8;
   --radius: 3px;
   --max-width: 1080px;
 }
@@ -85,10 +85,10 @@ em { color: var(--blue); font-style: normal; }
 .project-row { display: grid; grid-template-columns: minmax(260px, 0.75fr) minmax(0, 1.25fr); gap: clamp(38px, 6vw, 64px); align-items: center; }
 .project-visual { position: relative; display: grid; min-height: 330px; place-content: center; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); }
 .project-visual::before, .case-image::before { display: none; }
-.project-visual-one { background: #dcecff; color: var(--blue-dark); }
-.project-visual-two { background: #edf5ff; color: var(--blue-dark); }
-.project-visual-three { background: #d4e5f7; color: var(--blue-dark); }
-.project-visual-four { background: #f2f7fc; color: var(--blue-dark); }
+.project-visual-one { background: #e2e2e2; color: var(--blue-dark); }
+.project-visual-two { background: #eeeeee; color: var(--blue-dark); }
+.project-visual-three { background: #d8d8d8; color: var(--blue-dark); }
+.project-visual-four { background: #f4f4f4; color: var(--blue-dark); }
 .project-number { position: absolute; top: 24px; left: 24px; font-size: 0.75rem; letter-spacing: 0.1em; }
 .project-placeholder { position: relative; z-index: 1; font-family: "Manrope", sans-serif; font-size: 1.1rem; font-weight: 600; }
 .project-type { margin-bottom: 16px; color: var(--ink); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.02em; text-transform: none; }
@@ -114,7 +114,7 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
 .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px 32px; padding-block: 52px 72px; }
 .case-image { position: relative; display: grid; aspect-ratio: 1.58 / 1; min-height: 0; margin: 0 0 20px; place-items: center; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); }
 .case-image img { width: 100%; height: 100%; object-fit: cover; }
-.case-image--contain img { object-fit: contain; background: #edf5ff; }
+.case-image--contain img { object-fit: contain; background: #eeeeee; }
 .case-image-link:hover, .case-image-link:focus-visible { border-color: var(--blue); }
 .case-image span { position: relative; z-index: 1; font-family: "Manrope", sans-serif; font-weight: 600; }
 .case-card h2 { margin-bottom: 16px; font-size: 2rem; }
