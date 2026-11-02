@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/styles.css?v=21" />
+    <link rel="stylesheet" href="assets/styles.css?v=22" />
     <script src="assets/script.js?v=17" defer></script>
   </head>
   <body data-page="projects">
@@ -36,10 +36,6 @@
         </div>
       </section>
 
-      <figure class="project-detail-cover">
-        <img src="assets/deepcofi-test-setup.png" alt="DeepCoFi experimental setup with two soft fingers, internal cameras, microphones, actuators, and a test object" />
-      </figure>
-
       <div class="project-detail-layout section-shell">
         <div class="project-detail-content">
           <section class="project-detail-section">
@@ -55,11 +51,17 @@
           </section>
 
           <div class="project-media-grid" aria-label="DeepCoFi project visuals">
-            <figure class="project-media-featured">
-              <img src="assets/deepcofi-graphical-abstract.jpg" alt="DeepCoFi graphical abstract showing the soft finger sensing system, visual and acoustic inputs, two-stage folding reconstruction, and point-cloud prediction" loading="lazy" decoding="async" />
-              <figcaption>System overview</figcaption>
-            </figure>
-            <div class="project-media-stack">
+            <div class="project-media-column">
+              <figure>
+                <img src="assets/deepcofi-test-setup.png" alt="DeepCoFi experimental setup with two soft fingers, internal cameras, microphones, actuators, and a test object" loading="lazy" decoding="async" />
+                <figcaption>Dual-finger experimental setup</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/deepcofi-graphical-abstract.jpg" alt="DeepCoFi graphical abstract showing the soft finger sensing system, visual and acoustic inputs, two-stage folding reconstruction, and point-cloud prediction" loading="lazy" decoding="async" />
+                <figcaption>System overview</figcaption>
+              </figure>
+            </div>
+            <div class="project-media-column">
               <figure>
                 <img src="assets/deepcofi-training.webp" alt="Animated visualization of a DeepCoFi point-cloud reconstruction during neural network training" loading="lazy" decoding="async" />
                 <figcaption>Point-cloud reconstruction during training</figcaption>

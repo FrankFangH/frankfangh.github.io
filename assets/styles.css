@@ -127,8 +127,6 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
 .project-detail-hero h1 { max-width: 900px; margin-bottom: 22px; font-size: clamp(2.35rem, 5vw, 4.25rem); }
 .project-detail-lede { max-width: 760px; margin-bottom: 28px; font-size: clamp(1.05rem, 1.8vw, 1.25rem); line-height: 1.65; }
 .project-detail-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.project-detail-cover { width: min(calc(100% - 48px), var(--max-width)); margin: 44px auto 0; border: 1px solid var(--line); }
-.project-detail-cover img { width: 100%; max-height: 640px; object-fit: cover; }
 .project-detail-layout { padding-top: 58px; }
 .project-detail-content { max-width: 900px; margin-inline: auto; }
 .project-detail-section { padding-bottom: 38px; }
@@ -136,12 +134,11 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
 .project-detail-section h2 { margin-bottom: 18px; font-size: clamp(1.55rem, 2.5vw, 2.15rem); }
 .project-detail-section p { margin-bottom: 16px; }
 .project-detail-section p:last-child { margin-bottom: 0; }
-.project-media-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.35fr); gap: 14px; align-items: start; margin: 8px 0 46px; }
+.project-media-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; margin: 8px 0 46px; }
 .project-media-grid figure { margin: 0; }
 .project-media-grid img { width: 100%; border: 1px solid var(--line); background: var(--white); }
 .project-media-grid figcaption { margin-top: 7px; font-size: 0.78rem; line-height: 1.4; }
-.project-media-featured img { object-fit: contain; }
-.project-media-stack { display: grid; gap: 14px; }
+.project-media-column { display: grid; gap: 14px; }
 .project-contribution-list { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
 .project-contribution-list li { padding: 18px 20px; border-left: 3px solid var(--blue); background: var(--paper); }
 .project-contribution-list strong { display: block; margin-bottom: 4px; font-family: "Manrope", sans-serif; }
@@ -231,7 +228,6 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
   .project-grid { gap: 44px; padding-block: 40px 56px; }
   .project-detail-hero { padding-block: 32px 38px; }
   .project-detail-back { margin-bottom: 26px; }
-  .project-detail-cover { width: calc(100% - 32px); margin-top: 28px; }
   .project-detail-layout { padding-top: 40px; }
   .project-media-grid { grid-template-columns: 1fr; }
   .case-image { min-height: 0; }
