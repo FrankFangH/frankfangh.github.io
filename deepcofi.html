@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DeepCoFi: visual-auditory proprioception for reconstructing soft robotic finger shape and contact." />
+    <title>DeepCoFi — Haohan Fang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/styles.css?v=18" />
+    <script src="assets/script.js?v=17" defer></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header-minimal">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span><span class="sr-only">Open menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="projects.html" data-nav="projects">Projects</a>
+        <a class="nav-cta" href="assets/Haohan_Fang_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+      </nav>
+    </header>
+
+    <main id="main" class="project-detail">
+      <section class="project-detail-hero section-shell">
+        <a class="project-detail-back" href="projects.html">← Back to projects</a>
+        <p class="project-detail-meta">AI4CE Lab · ICRA 2026 · Multimodal robotic perception</p>
+        <h1>Visual-Auditory Proprioception of Soft Finger Shape and Contact</h1>
+        <p class="project-detail-lede">DeepCoFi combines internal vision and acoustic sensing to reconstruct the global shape of a deformable robotic finger while localizing contact—even when bending or occlusion limits what the camera can see.</p>
+        <div class="project-detail-actions">
+          <a class="button button-primary" href="https://ai4ce.github.io/DeepCoFi/" target="_blank" rel="noopener">Official project page ↗</a>
+          <a class="button button-secondary" href="https://ai4ce.github.io/DeepCoFi/static/pdfs/DeepCoFi.pdf" target="_blank" rel="noopener">Read the paper ↗</a>
+        </div>
+      </section>
+
+      <figure class="project-detail-cover">
+        <img src="assets/deepcofi-test-setup.png" alt="DeepCoFi experimental setup with two soft fingers, internal cameras, microphones, actuators, and a test object" />
+      </figure>
+
+      <div class="project-detail-layout section-shell">
+        <aside>
+          <dl class="project-facts">
+            <div class="project-fact"><dt>Conference</dt><dd>IEEE ICRA 2026</dd></div>
+            <div class="project-fact"><dt>Laboratory</dt><dd>NYU AI4CE Lab</dd></div>
+            <div class="project-fact"><dt>Role</dt><dd>Co-author and research contributor</dd></div>
+            <div class="project-fact"><dt>Modalities</dt><dd>Internal vision and acoustics</dd></div>
+            <div class="project-fact"><dt>Output</dt><dd>2,025-point 3D surface</dd></div>
+          </dl>
+        </aside>
+
+        <div class="project-detail-content">
+          <section class="project-detail-section">
+            <h2>The challenge</h2>
+            <p>Soft fingers deform continuously, so a robot must estimate both overall bending and small contact-induced changes to interact safely. Internal cameras capture global shape well, but large deformations and external contacts can occlude important regions of the finger.</p>
+            <p>Acoustic reflections provide complementary information: sound can carry contact cues from areas that are difficult to observe directly, making it useful when vision alone becomes unreliable.</p>
+          </section>
+
+          <section class="project-detail-section">
+            <h2>Multimodal approach</h2>
+            <p>DeepCoFi encodes internal camera images and acoustic spectrograms with dual ResNet-18 backbones, then fuses both modalities into a shared latent representation. A two-stage FoldingNet decoder first reconstructs the finger's global bending shape and then refines localized contact deformation.</p>
+            <p>The result is a geometry-aware point-cloud prediction that benefits from visual spatial detail and acoustic robustness under occlusion.</p>
+          </section>
+
+          <figure class="project-detail-visual">
+            <img src="assets/deepcofi-soft-finger.png" alt="Soft robotic finger with a transparent articulated exoskeleton used in the DeepCoFi system" />
+            <figcaption>The soft finger integrates multimodal sensing while an external articulated structure supports controlled actuation and data collection.</figcaption>
+          </figure>
+
+          <section class="project-detail-section">
+            <h2>My contribution</h2>
+            <p>As a project contributor and co-author at NYU's AI4CE Lab, I worked on multimodal proprioception for soft robotic grippers, supporting the integration and evaluation of visual and acoustic sensing for finger-shape and contact reconstruction.</p>
+          </section>
+
+          <section class="project-detail-section">
+            <h2>Results</h2>
+            <p>The multimodal, two-stage design improves reconstruction across large bending and occluded contact conditions while retaining a lightweight inference pipeline.</p>
+            <ul class="project-result-list">
+              <li><strong>1.51 mm</strong>Chamfer reconstruction error</li>
+              <li><strong>47% lower</strong>contact error than a DeepSoRo-based baseline</li>
+            </ul>
+          </section>
+
+          <section class="project-detail-section">
+            <h2>Publication</h2>
+            <p class="project-citation">Qinsong Guo*, Ke Yang*, Hanwen Zhao, Haohan Fang, Haoxuan Wang, and Chen Feng. “Visual-Auditory Proprioception of Soft Finger Shape and Contact.” IEEE International Conference on Robotics and Automation (ICRA), 2026.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

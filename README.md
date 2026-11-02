@@ -6,6 +6,7 @@ Personal portfolio for Haohan Fang, featuring research in robotic perception, mu
 
 - `index.html` — introduction and featured publication
 - `projects.html` — selected projects and research
+- `deepcofi.html` — detailed DeepCoFi research case study
 
 ## Preview locally
 

@@ -119,6 +119,34 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
 .case-image span { position: relative; z-index: 1; font-family: "Manrope", sans-serif; font-weight: 600; }
 .case-card h2 { margin-bottom: 16px; font-size: 2rem; }
 .case-card > p:not(.project-type) { color: var(--ink-soft); }
+
+.project-detail { padding-bottom: 72px; }
+.project-detail-hero { padding-block: 44px 48px; border-bottom: 1px solid var(--line); }
+.project-detail-back { display: inline-flex; margin-bottom: 34px; color: var(--blue); font-size: 0.9rem; font-weight: 600; }
+.project-detail-meta { margin-bottom: 14px; color: var(--blue); font-size: 0.76rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.project-detail-hero h1 { max-width: 900px; margin-bottom: 22px; font-size: clamp(2.35rem, 5vw, 4.25rem); }
+.project-detail-lede { max-width: 760px; margin-bottom: 28px; font-size: clamp(1.05rem, 1.8vw, 1.25rem); line-height: 1.65; }
+.project-detail-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.project-detail-cover { width: min(calc(100% - 48px), var(--max-width)); margin: 44px auto 0; border: 1px solid var(--line); }
+.project-detail-cover img { width: 100%; max-height: 640px; object-fit: cover; }
+.project-detail-layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: clamp(46px, 8vw, 96px); padding-top: 58px; }
+.project-facts { align-self: start; border-top: 1px solid var(--line); }
+.project-fact { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.project-fact dt { margin-bottom: 4px; color: var(--blue); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.project-fact dd { margin: 0; font-size: 0.92rem; line-height: 1.5; }
+.project-detail-content { max-width: 720px; }
+.project-detail-section { padding-bottom: 38px; }
+.project-detail-section + .project-detail-section { padding-top: 38px; border-top: 1px solid var(--line); }
+.project-detail-section h2 { margin-bottom: 18px; font-size: clamp(1.55rem, 2.5vw, 2.15rem); }
+.project-detail-section p { margin-bottom: 16px; }
+.project-detail-section p:last-child { margin-bottom: 0; }
+.project-detail-visual { margin: 8px 0 42px; }
+.project-detail-visual img { width: 100%; border: 1px solid var(--line); }
+.project-detail-visual figcaption { margin-top: 10px; font-size: 0.82rem; line-height: 1.5; }
+.project-result-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
+.project-result-list li { padding: 18px; border: 1px solid var(--line); background: var(--paper); }
+.project-result-list strong { display: block; color: var(--blue); font-family: "Manrope", sans-serif; font-size: 1.4rem; }
+.project-citation { padding: 22px; border-left: 3px solid var(--blue); background: var(--paper); font-size: 0.92rem; }
 .two-column-section { display: grid; grid-template-columns: 0.45fr 1.55fr; gap: 70px; padding-block: 100px 130px; }
 .timeline { border-top: 1px solid var(--line); }
 .timeline-item { display: grid; grid-template-columns: 145px 1fr; gap: 36px; padding: 40px 0; border-bottom: 1px solid var(--line); }
@@ -177,6 +205,10 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
   .project-row .project-copy { order: 1; }
   .two-column-section { grid-template-columns: 1fr; gap: 25px; }
   .about-layout { grid-template-columns: 1fr; }
+  .project-detail-layout { grid-template-columns: 1fr; gap: 44px; }
+  .project-facts { display: grid; grid-template-columns: repeat(2, 1fr); }
+  .project-fact:nth-child(odd) { padding-right: 18px; }
+  .project-fact:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--line); }
   .about-photo { min-height: 450px; }
   .site-footer { grid-template-columns: 1fr 1fr; }
 }
@@ -202,6 +234,13 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
   .project-grid { grid-template-columns: 1fr; }
   .page-intro { padding-block: 38px; }
   .project-grid { gap: 44px; padding-block: 40px 56px; }
+  .project-detail-hero { padding-block: 32px 38px; }
+  .project-detail-back { margin-bottom: 26px; }
+  .project-detail-cover { width: calc(100% - 32px); margin-top: 28px; }
+  .project-detail-layout { padding-top: 40px; }
+  .project-facts { grid-template-columns: 1fr; }
+  .project-fact:nth-child(odd), .project-fact:nth-child(even) { padding-inline: 0; border-left: 0; }
+  .project-result-list { grid-template-columns: 1fr; }
   .case-image { min-height: 0; }
   .timeline-item { grid-template-columns: 1fr; gap: 10px; }
   .about-photo { min-height: 360px; }
