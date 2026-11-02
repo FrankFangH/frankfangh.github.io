@@ -143,6 +143,10 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
 .project-detail-visual { margin: 8px 0 42px; }
 .project-detail-visual img { width: 100%; border: 1px solid var(--line); }
 .project-detail-visual figcaption { margin-top: 10px; font-size: 0.82rem; line-height: 1.5; }
+.project-detail-visual figcaption a { color: var(--blue); font-weight: 600; }
+.project-detail-visual--graphic { width: min(100%, 620px); margin-inline: auto; }
+.project-detail-visual--graphic img { background: var(--white); object-fit: contain; }
+.project-detail-visual--compact { width: min(100%, 520px); }
 .project-result-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
 .project-result-list li { padding: 18px; border: 1px solid var(--line); background: var(--paper); }
 .project-result-list strong { display: block; color: var(--blue); font-family: "Manrope", sans-serif; font-size: 1.4rem; }

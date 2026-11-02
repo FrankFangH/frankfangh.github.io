@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/styles.css?v=18" />
+    <link rel="stylesheet" href="assets/styles.css?v=19" />
     <script src="assets/script.js?v=17" defer></script>
   </head>
   <body data-page="projects">
@@ -58,6 +58,11 @@
             <p>Acoustic reflections provide complementary information: sound can carry contact cues from areas that are difficult to observe directly, making it useful when vision alone becomes unreliable.</p>
           </section>
 
+          <figure class="project-detail-visual project-detail-visual--graphic">
+            <img src="assets/deepcofi-graphical-abstract.jpg" alt="DeepCoFi graphical abstract showing the soft finger sensing system, visual and acoustic inputs, two-stage folding reconstruction, and point-cloud prediction" loading="lazy" decoding="async" />
+            <figcaption>DeepCoFi combines an internal image and acoustic spectrogram to recover global pose and refine occluded contact deformation. Image courtesy of <a href="https://timqinsongguo.squarespace.com/research/nyu-soft-robotics-perception-research" target="_blank" rel="noopener">Qinsong Guo's project page ↗</a>.</figcaption>
+          </figure>
+
           <section class="project-detail-section">
             <h2>Multimodal approach</h2>
             <p>DeepCoFi encodes internal camera images and acoustic spectrograms with dual ResNet-18 backbones, then fuses both modalities into a shared latent representation. A two-stage FoldingNet decoder first reconstructs the finger's global bending shape and then refines localized contact deformation.</p>
@@ -65,14 +70,19 @@
           </section>
 
           <figure class="project-detail-visual">
-            <img src="assets/deepcofi-soft-finger.png" alt="Soft robotic finger with a transparent articulated exoskeleton used in the DeepCoFi system" />
-            <figcaption>The soft finger integrates multimodal sensing while an external articulated structure supports controlled actuation and data collection.</figcaption>
+            <img src="assets/deepcofi-training.webp" alt="Animated visualization of a DeepCoFi point-cloud reconstruction during neural network training" loading="lazy" decoding="async" />
+            <figcaption>Point-cloud reconstruction during model training. Animation courtesy of <a href="https://timqinsongguo.squarespace.com/research/nyu-soft-robotics-perception-research" target="_blank" rel="noopener">Qinsong Guo's project page ↗</a>.</figcaption>
           </figure>
 
           <section class="project-detail-section">
             <h2>My contribution</h2>
             <p>As a project contributor and co-author at NYU's AI4CE Lab, I worked on multimodal proprioception for soft robotic grippers, supporting the integration and evaluation of visual and acoustic sensing for finger-shape and contact reconstruction.</p>
           </section>
+
+          <figure class="project-detail-visual project-detail-visual--compact">
+            <img src="assets/deepcofi-soft-finger.png" alt="Soft robotic finger with a transparent articulated exoskeleton used in the DeepCoFi system" loading="lazy" decoding="async" />
+            <figcaption>The soft finger integrates multimodal sensing while an external articulated structure supports controlled actuation and data collection.</figcaption>
+          </figure>
 
           <section class="project-detail-section">
             <h2>Results</h2>
@@ -82,6 +92,11 @@
               <li><strong>47% lower</strong>contact error than a DeepSoRo-based baseline</li>
             </ul>
           </section>
+
+          <figure class="project-detail-visual">
+            <img src="assets/deepcofi-point-cloud.webp" alt="Animated comparison of predicted and ground-truth soft-finger point clouds across bending conditions" loading="lazy" decoding="async" />
+            <figcaption>Predicted and ground-truth point clouds across representative deformation conditions. Animation courtesy of <a href="https://timqinsongguo.squarespace.com/research/nyu-soft-robotics-perception-research" target="_blank" rel="noopener">Qinsong Guo's project page ↗</a>.</figcaption>
+          </figure>
 
           <section class="project-detail-section">
             <h2>Publication</h2>
