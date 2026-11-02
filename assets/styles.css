@@ -134,11 +134,14 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
 .project-detail-section h2 { margin-bottom: 18px; font-size: clamp(1.55rem, 2.5vw, 2.15rem); }
 .project-detail-section p { margin-bottom: 16px; }
 .project-detail-section p:last-child { margin-bottom: 0; }
-.project-media-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; margin: 8px 0 46px; }
+.project-media-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; margin: 8px 0 14px; }
 .project-media-grid figure { margin: 0; }
 .project-media-grid img { width: 100%; border: 1px solid var(--line); background: var(--white); }
 .project-media-grid figcaption { margin-top: 7px; font-size: 0.78rem; line-height: 1.4; }
 .project-media-column { display: grid; gap: 14px; }
+.project-demo-video { margin: 0 0 46px; }
+.project-demo-video video { display: block; width: 100%; border: 1px solid var(--line); background: var(--black); }
+.project-demo-video figcaption { margin-top: 7px; font-size: 0.78rem; line-height: 1.4; }
 .project-contribution-list { margin: 0; padding-left: 1.25rem; list-style: disc; }
 .project-contribution-list li { margin-bottom: 12px; padding-left: 4px; }
 .project-contribution-list li:last-child { margin-bottom: 0; }
