@@ -129,24 +129,22 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
 .project-detail-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .project-detail-cover { width: min(calc(100% - 48px), var(--max-width)); margin: 44px auto 0; border: 1px solid var(--line); }
 .project-detail-cover img { width: 100%; max-height: 640px; object-fit: cover; }
-.project-detail-layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: clamp(46px, 8vw, 96px); padding-top: 58px; }
-.project-facts { align-self: start; border-top: 1px solid var(--line); }
-.project-fact { padding: 16px 0; border-bottom: 1px solid var(--line); }
-.project-fact dt { margin-bottom: 4px; color: var(--blue); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
-.project-fact dd { margin: 0; font-size: 0.92rem; line-height: 1.5; }
-.project-detail-content { max-width: 720px; }
+.project-detail-layout { padding-top: 58px; }
+.project-detail-content { max-width: 900px; margin-inline: auto; }
 .project-detail-section { padding-bottom: 38px; }
 .project-detail-section + .project-detail-section { padding-top: 38px; border-top: 1px solid var(--line); }
 .project-detail-section h2 { margin-bottom: 18px; font-size: clamp(1.55rem, 2.5vw, 2.15rem); }
 .project-detail-section p { margin-bottom: 16px; }
 .project-detail-section p:last-child { margin-bottom: 0; }
-.project-detail-visual { margin: 8px 0 42px; }
-.project-detail-visual img { width: 100%; border: 1px solid var(--line); }
-.project-detail-visual figcaption { margin-top: 10px; font-size: 0.82rem; line-height: 1.5; }
-.project-detail-visual figcaption a { color: var(--blue); font-weight: 600; }
-.project-detail-visual--graphic { width: min(100%, 620px); margin-inline: auto; }
-.project-detail-visual--graphic img { background: var(--white); object-fit: contain; }
-.project-detail-visual--compact { width: min(100%, 520px); }
+.project-media-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.35fr); gap: 14px; align-items: start; margin: 8px 0 46px; }
+.project-media-grid figure { margin: 0; }
+.project-media-grid img { width: 100%; border: 1px solid var(--line); background: var(--white); }
+.project-media-grid figcaption { margin-top: 7px; font-size: 0.78rem; line-height: 1.4; }
+.project-media-featured img { object-fit: contain; }
+.project-media-stack { display: grid; gap: 14px; }
+.project-contribution-list { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.project-contribution-list li { padding: 18px 20px; border-left: 3px solid var(--blue); background: var(--paper); }
+.project-contribution-list strong { display: block; margin-bottom: 4px; font-family: "Manrope", sans-serif; }
 .project-result-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
 .project-result-list li { padding: 18px; border: 1px solid var(--line); background: var(--paper); }
 .project-result-list strong { display: block; color: var(--blue); font-family: "Manrope", sans-serif; font-size: 1.4rem; }
@@ -209,10 +207,6 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
   .project-row .project-copy { order: 1; }
   .two-column-section { grid-template-columns: 1fr; gap: 25px; }
   .about-layout { grid-template-columns: 1fr; }
-  .project-detail-layout { grid-template-columns: 1fr; gap: 44px; }
-  .project-facts { display: grid; grid-template-columns: repeat(2, 1fr); }
-  .project-fact:nth-child(odd) { padding-right: 18px; }
-  .project-fact:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--line); }
   .about-photo { min-height: 450px; }
   .site-footer { grid-template-columns: 1fr 1fr; }
 }
@@ -242,8 +236,7 @@ body[data-page="projects"] .page-intro > p:last-child { font-size: 1rem; }
   .project-detail-back { margin-bottom: 26px; }
   .project-detail-cover { width: calc(100% - 32px); margin-top: 28px; }
   .project-detail-layout { padding-top: 40px; }
-  .project-facts { grid-template-columns: 1fr; }
-  .project-fact:nth-child(odd), .project-fact:nth-child(even) { padding-inline: 0; border-left: 0; }
+  .project-media-grid { grid-template-columns: 1fr; }
   .project-result-list { grid-template-columns: 1fr; }
   .case-image { min-height: 0; }
   .timeline-item { grid-template-columns: 1fr; gap: 10px; }
