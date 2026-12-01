@@ -32,7 +32,7 @@
         <p class="project-detail-lede">DeepCoFi combines internal vision and acoustic sensing to reconstruct the global shape of a deformable robotic finger while localizing contact—even when bending or occlusion limits what the camera can see.</p>
         <div class="project-detail-actions">
           <a class="button button-primary" href="https://ai4ce.github.io/DeepCoFi/" target="_blank" rel="noopener">Official project page ↗</a>
-          <a class="button button-secondary" href="https://ai4ce.github.io/DeepCoFi/static/pdfs/DeepCoFi.pdf" target="_blank" rel="noopener">Read the paper ↗</a>
+          <a class="button button-secondary" href="https://ieeexplore.ieee.org/document/11696417" target="_blank" rel="noopener">Read the paper ↗</a>
         </div>
       </section>
 
@@ -85,7 +85,7 @@
             <h2>My contributions</h2>
             <ul class="project-contribution-list">
               <li><strong>Multimodal reconstruction.</strong> Co-developed DeepCoFi by fusing RGB imagery and acoustic mel-spectrograms through dual ResNet-18 encoders and a two-stage FoldingNet decoder to reconstruct soft-finger geometry and contact deformation as 2,025-point 3D surfaces.</li>
-              <li><strong>Dataset and evaluation.</strong> Curated 1,617 configurations spanning 20 bending states, 24 contact locations, two indentation depths, and both single- and multi-contact cases.</li>
+              <li><strong>Dataset and evaluation.</strong> Curated 1,617 configurations spanning 20 bending states, 24 contact locations, two indentation depths, and both single- and multi-contact cases; evaluated DeepCoFi against a DeepSoRo-based baseline, achieving 1.51 mm Chamfer error and 47% lower contact error.</li>
               <li><strong>Robotic test platform.</strong> Designed an SLA-printed exoskeleton and dual-finger platform with independent servo actuation and synchronized audiovisual sensing; conducted 600 randomized grasps across 10 objects, achieving 85% test accuracy in downstream object classification.</li>
             </ul>
           </section>
