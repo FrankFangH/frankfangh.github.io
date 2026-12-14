@@ -1,6 +1,6 @@
 # Haohan Fang — Portfolio
 
-Personal portfolio for Haohan Fang, featuring research in robotic perception, multimodal sensing, computer vision, and motion planning.
+Personal portfolio for Haohan Fang, featuring research in robotic perception, multimodal sensing, computer vision, state estimation, and software engineering.
 
 ## Pages
 

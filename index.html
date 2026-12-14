@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/styles.css?v=30" />
+    <link rel="stylesheet" href="assets/styles.css?v=31" />
     <script src="assets/script.js?v=18" defer></script>
   </head>
   <body data-page="home">
@@ -39,17 +39,19 @@
         <div class="hero-copy">
           <h1>Haohan (Frank) Fang</h1>
           <p class="hero-intro">
-            I completed my undergraduate studies at New York University, earning a joint B.A. in Mathematics and Computer Science with a minor in Game Design. At NYU's AI4CE Lab, I worked on multimodal proprioception for soft robotic grippers, combining visual and acoustic sensing to reconstruct finger shape and contact.
+            I am pursuing an M.S. in Computer Science at Columbia University in the Vision, Graphics, Interaction, and Robotics (VGIR) track, with graduation expected in December 2027. My work connects multimodal perception, 3D reconstruction, and robotic state estimation.
           </p>
           <p class="hero-intro-secondary">
-            I am pursuing an M.S. in Computer Science at Columbia University, focusing on Vision, Graphics, Interaction, and Robotics (VGIR), with graduation expected in December 2027. My current projects span robot motion planning, visual state estimation, image-based 3D reconstruction, and motion estimation.
+            I earned a joint B.A. in Mathematics and Computer Science from New York University in May 2026, with a minor in Game Design. At NYU's AI4CE Lab, advised by Prof. Chen Feng, I worked on DeepCoFi: combining visual and acoustic sensing to reconstruct soft-finger shape and contact. This work was published at ICRA 2026.
           </p>
+          <p class="profile-availability">New York, NY · Available Summer 2027</p>
           <a class="past-project-link" href="projects.html">View projects <span>→</span></a>
           <div class="profile-contact" aria-label="Contact information">
             <p class="profile-contact-label">Contact</p>
             <div class="profile-contact-links">
               <a href="mailto:hf2556@columbia.edu">hf2556@columbia.edu</a>
               <a href="https://www.linkedin.com/in/haohan-fang/">LinkedIn ↗</a>
+              <a href="https://github.com/FrankFangH">GitHub ↗</a>
             </div>
           </div>
         </div>
@@ -74,13 +76,32 @@
         </article>
       </section>
 
+      <section class="section-shell publication-section" id="experience">
+        <div class="section-heading reveal"><h2>Experience</h2></div>
+        <div class="experience-list reveal">
+          <article class="experience-entry">
+            <p class="experience-meta">NYU AI4CE Lab · Feb 2025–May 2026</p>
+            <h3>Research Assistant</h3>
+            <p>Advisor: Prof. Chen Feng. Acquired and preprocessed 1,617 visual-audio configurations for soft-finger reconstruction, co-designed the DeepCoFi model, and conducted 600 dual-finger grasping trials across 10 objects.</p>
+            <a class="experience-link" href="deepcofi.html">Explore DeepCoFi →</a>
+          </article>
+          <article class="experience-entry">
+            <p class="experience-meta">Petch LLC · Jun–Aug 2025 · New York, NY</p>
+            <h3>Software Engineering Intern</h3>
+            <p>Developed Supabase backend features for a React Native pet-matching app, including PostgreSQL RPC functions for preference-based matching and row-level security for user, pet, and photo data.</p>
+            <p>Implemented offline-first caching and background synchronization for chat and match lists. Shipped real-time chat notifications, blocking, and account deletion while coordinating schema migrations with frontend changes.</p>
+          </article>
+        </div>
+      </section>
+
       <section class="section-shell publication-section" id="skills">
         <div class="section-heading reveal"><h2>Skills</h2></div>
         <div class="reveal">
-          <p><strong>Programming:</strong> Python, Java, JavaScript, C</p>
-          <p><strong>ML / Robotics:</strong> PyTorch, OpenCV, Open3D, PyBullet, NumPy, GTSAM</p>
+          <p><strong>Programming:</strong> Python, C, SQL, TypeScript / JavaScript, Java</p>
+          <p><strong>ML / 3D Vision:</strong> PyTorch, NumPy, OpenCV, Open3D, point-cloud learning, multimodal fusion, 3D reconstruction</p>
+          <p><strong>Robotics / Simulation:</strong> MuJoCo, robosuite, GTSAM; state estimation (EKF, particle filter), factor-graph SLAM</p>
           <p><strong>Models / Methods:</strong> ResNet-18, FoldingNet, EKF, Particle Filters, Factor-Graph SLAM, Sampling-Based Motion Planning (PRM, RRT), Multi-View Geometry</p>
-          <p><strong>Frameworks / Tools:</strong> Git, Linux, Docker, React Native, Express.js, Spring Boot, Flask, Jenkins</p>
+          <p><strong>Software / Tools:</strong> Git, Linux, Docker, PostgreSQL, Supabase, React Native</p>
           <p><strong>Languages:</strong> Mandarin (native), English (fluent)</p>
         </div>
       </section>

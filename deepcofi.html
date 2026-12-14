@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/styles.css?v=30" />
+    <link rel="stylesheet" href="assets/styles.css?v=31" />
     <script src="assets/script.js?v=18" defer></script>
   </head>
   <body data-page="projects">
@@ -27,7 +27,7 @@
     <main id="main" class="project-detail">
       <section class="project-detail-hero section-shell">
         <a class="project-detail-back" href="projects.html">← Back to projects</a>
-        <p class="project-detail-meta">AI4CE Lab · ICRA 2026 · Multimodal robotic perception</p>
+        <p class="project-detail-meta">NYU AI4CE Lab · Feb 2025–May 2026 · ICRA 2026</p>
         <h1>Visual-Auditory Proprioception of Soft Finger Shape and Contact</h1>
         <p class="project-detail-lede">DeepCoFi combines internal vision and acoustic sensing to reconstruct the global shape of a deformable robotic finger while localizing contact—even when bending or occlusion limits what the camera can see.</p>
         <div class="project-detail-actions">
@@ -84,10 +84,15 @@
           <section class="project-detail-section">
             <h2>My contributions</h2>
             <ul class="project-contribution-list">
-              <li><strong>Multimodal reconstruction.</strong> Co-developed DeepCoFi by fusing RGB imagery and acoustic mel-spectrograms through dual ResNet-18 encoders and a two-stage FoldingNet decoder to reconstruct soft-finger geometry and contact deformation as 2,025-point 3D surfaces.</li>
-              <li><strong>Dataset and evaluation.</strong> Curated 1,617 configurations spanning 20 bending states, 24 contact locations, two indentation depths, and both single- and multi-contact cases; evaluated DeepCoFi against a DeepSoRo-based baseline, achieving 1.51 mm Chamfer error and 47% lower contact error.</li>
-              <li><strong>Robotic test platform.</strong> Designed an SLA-printed exoskeleton and dual-finger platform with independent servo actuation and synchronized audiovisual sensing; conducted 600 randomized grasps across 10 objects, achieving 85% test accuracy in downstream object classification.</li>
+              <li><strong>Dataset acquisition and preprocessing.</strong> Drove acquisition and preprocessing of 1,617 visual-audio configurations spanning 20 bending states and 24 contact sites, pairing sensor inputs with 2,025-point surface targets.</li>
+              <li><strong>Multimodal reconstruction.</strong> Co-designed a visual-audio model with dual ResNet-18 encoders and a two-stage FoldingNet decoder for global bending reconstruction and local contact refinement. The model achieved 1.51 mm validation Chamfer distance and 47% lower asymmetric Hausdorff distance than the DeepSoRo-MLP baseline.</li>
+              <li><strong>Grasping experiments.</strong> Conducted dual-finger grasping experiments with 600 trials across 10 objects, providing multimodal data for a point-cloud classifier that achieved 85% test accuracy.</li>
             </ul>
+          </section>
+
+          <section class="project-detail-section">
+            <h2>Research role</h2>
+            <p>Research Assistant at NYU's AI4CE Lab, February 2025–May 2026. Advisor: Prof. Chen Feng.</p>
           </section>
 
           <section class="project-detail-section">

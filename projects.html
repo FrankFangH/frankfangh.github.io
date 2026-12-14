@@ -6,37 +6,38 @@
     <title>Projects — Haohan Fang</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/styles.css?v=30" /><script src="assets/script.js?v=18" defer></script>
+    <link rel="stylesheet" href="assets/styles.css?v=31" /><script src="assets/script.js?v=18" defer></script>
   </head>
   <body data-page="projects">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header site-header-minimal"><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><span class="sr-only">Open menu</span></button><nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a href="index.html" data-nav="home">Home</a><a href="projects.html" data-nav="projects">Projects</a><a class="nav-cta" href="assets/Haohan_Fang_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></nav></header>
     <main id="main" class="inner-page">
-      <section class="page-intro section-shell reveal"><h1>Projects &amp; research.</h1><p>Work in multimodal robotic perception, motion planning, computer vision, and machine-learning data systems.</p></section>
+      <section class="page-intro section-shell reveal"><h1>Projects &amp; research.</h1><p>Work in multimodal robotic perception, 3D reconstruction, state estimation, and application development.</p></section>
       <section class="section-shell project-grid">
-        <article class="case-card reveal"><a class="case-image case-image-link" href="deepcofi.html" aria-label="Read the DeepCoFi project case study"><img src="assets/deepcofi-test-setup.png" alt="DeepCoFi dual soft-finger test setup with camera, microphone, actuators, and test object" /></a><p class="project-type">AI4CE Lab · 2025–2026</p><h2>DeepCoFi</h2><p>A multimodal proprioception framework using dual ResNet-18 encoders and a two-stage FoldingNet decoder to reconstruct soft-finger geometry and contact deformation as 2,025-point 3D surfaces.</p><p class="case-result">Result: 1.51 mm Chamfer error and 47% lower contact error than a DeepSoRo-based baseline.</p></article>
+        <article class="case-card reveal"><a class="case-image case-image-link" href="deepcofi.html" aria-label="Read the DeepCoFi project case study"><img src="assets/deepcofi-test-setup.png" alt="DeepCoFi dual soft-finger test setup with camera, microphone, actuators, and test object" /></a><p class="project-type">NYU AI4CE Lab · Feb 2025–May 2026 · ICRA 2026</p><h2>DeepCoFi</h2><p>A multimodal proprioception framework using dual ResNet-18 encoders and a two-stage FoldingNet decoder to reconstruct soft-finger geometry and contact deformation as 2,025-point 3D surfaces.</p><p class="case-result">Results: 1.51 mm validation Chamfer distance and 47% lower asymmetric Hausdorff distance than the DeepSoRo-MLP baseline. Dual-finger experiments supplied 600 trials across 10 objects for a point-cloud classifier that achieved 85% test accuracy.</p></article>
         <article class="case-card reveal">
-          <figure class="case-image case-image--contain case-image-coming-soon" tabindex="0" aria-label="Robot Motion Planning and Visual State Estimation project page coming soon"><img src="assets/robot-arm-motion-planning-v2.png" alt="Simulated robot arm planning a collision-free motion between two obstacles" /><figcaption>Project page<br /><strong>Coming soon</strong></figcaption></figure>
-          <p class="project-type">Columbia University · Sep 2026–Present · PyBullet · GTSAM</p>
-          <h2>Robot Motion Planning and Visual State Estimation</h2>
-          <p>A simulated 7-DOF KUKA iiwa system integrating SE(3) frame transformations, collision checking, damped least-squares inverse kinematics, and P/PI joint control. Developed PRM and RRT planners with collision-checked local connections, randomized shortcutting, and trajectory densification.</p>
-          <p>Built particle-filter and EKF localization pipelines, then integrated AprilTag pose estimation and confidence-weighted simulated object-pose measurements into GTSAM factor-graph SLAM.</p>
+          <figure class="case-image case-image--contain case-image-coming-soon" tabindex="0" aria-label="State Estimation and SLAM in Robotic Simulation project page coming soon"><img src="assets/robot-arm-motion-planning-v2.png" alt="Illustration of robot-arm motion planning around obstacles" /><figcaption>Project page<br /><strong>Coming soon</strong></figcaption></figure>
+          <p class="project-type">Columbia University · Sep 2026–Present · MuJoCo / robosuite · GTSAM</p>
+          <h2>State Estimation and SLAM in Robotic Simulation</h2>
+          <p>Implemented particle-filter and EKF localization using motion models and noisy range-bearing observations, evaluating state estimates under sensor noise and motion disturbances. Combined AprilTag/PnP pose observations with GTSAM factor-graph optimization.</p>
+          <p>The broader simulation pipeline also covers SE(3) frame transformations, collision checking, damped least-squares inverse kinematics, P/PI joint control, and PRM/RRT motion planning with shortcutting and trajectory densification.</p>
           <p class="case-result">Result: reduced translation RMSE from 3.01 cm to 1.21 cm versus fixed measurement noise in a synthetic benchmark.</p>
         </article>
         <article class="case-card reveal">
-          <figure class="case-image case-image-coming-soon" tabindex="0" aria-label="Image-Based 3D Reconstruction and Motion Estimation project page coming soon"><img src="assets/geometric-visual-perception-panorama.png" alt="Panoramic reconstruction of the Columbia University campus produced from multiple aligned images" /><figcaption>Project page<br /><strong>Coming soon</strong></figcaption></figure>
+          <figure class="case-image case-image-coming-soon" tabindex="0" aria-label="Stereo 3D Reconstruction and Depth Processing project page coming soon"><img src="assets/geometric-visual-perception-panorama.png" alt="Panoramic reconstruction of the Columbia University campus produced from multiple aligned images" /><figcaption>Project page<br /><strong>Coming soon</strong></figcaption></figure>
           <p class="project-type">Columbia University · Sep 2026–Present · OpenCV · NumPy</p>
-          <h2>Image-Based 3D Reconstruction and Motion Estimation</h2>
-          <p>Built a panorama stitching pipeline with SIFT correspondences, RANSAC-based homography estimation, backward warping, and distance-weighted blending. Implemented camera calibration and epipolar stereo matching for 3D reconstruction.</p>
-          <p>Recovered surface normals and albedo with photometric stereo, denoised depth maps with bilateral filtering, and estimated motion using Lucas–Kanade optical flow.</p>
+          <h2>Stereo 3D Reconstruction and Depth Processing</h2>
+          <p>Implemented camera calibration and stereo matching to recover depth maps and 3D point clouds from image pairs. Used epipolar constraints for correspondence search and bilateral filtering to denoise depth while preserving geometric boundaries.</p>
+          <p>Related computer vision work includes panorama stitching with SIFT, RANSAC-based homography estimation, backward warping, and distance-weighted blending; photometric stereo for surface normals and albedo; and Lucas–Kanade optical flow for motion estimation.</p>
           <p class="case-result">Result: 0.52-pixel RMS reprojection error on the calibration dataset.</p>
         </article>
         <article class="case-card reveal">
           <a class="case-image case-image--contain case-image-link" href="https://www.petchapp.com/" target="_blank" rel="noopener" aria-label="Visit the Petch website"><img src="assets/petch-ml-platform.png" alt="Petch mobile app showing its map, pet personality quiz, and social explorer profiles" /></a>
           <p class="project-type">Petch LLC · Jun–Aug 2025 · Software Engineering Intern</p>
-          <h2>ML Data Platform</h2>
-          <p>Built an end-to-end ML pipeline for ingesting in-app video and sensor streams, segmenting recordings into model-ready samples, removing corrupted frames, and exporting sharded datasets for downstream training.</p>
-          <p class="case-result">Engineered offline-first caching, crash-safe write-behind queues, and conflict-aware background synchronization to preserve training data across application restarts and unreliable networks.</p>
+          <h2>Petch: Pet-Matching App</h2>
+          <p>Developed backend features on Supabase for a React Native app. Wrote PostgreSQL RPC functions for preference-based matching and row-level security policies for user, pet, and photo data.</p>
+          <p>Implemented offline-first caching and background synchronization for chat and match lists, keeping app state consistent across restarts and unreliable networks.</p>
+          <p class="case-result">Shipped real-time chat notifications, blocking, and account deletion, coordinating schema migrations with frontend changes.</p>
         </article>
       </section>
     </main>
